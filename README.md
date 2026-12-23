@@ -1,8 +1,8 @@
-# Mod UI Fixes for SB4
+# Mod UI Fixes
 
 ## Overview
 
-Mod UI Fixes for SB4 is a small client-side mod made for the FTB StoneBlock 4 modpack. Several mods in the pack draw parts of their UI from fixed English text, so a resource pack cannot translate them. This mod patches those spots to read translation keys instead, and fixes a few related display issues. It adds no blocks, items or recipes, and it does not need to be installed on the server.
+Mod UI Fixes is a small client-side mod for NeoForge 1.21.1 modpacks. Several mods draw parts of their UI from fixed English text, so a resource pack cannot translate them. This mod patches those spots to read translation keys instead, and fixes a few related display issues. It adds no blocks, items or recipes, and it does not need to be installed on the server.
 
 ## Features
 

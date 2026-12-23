@@ -5,7 +5,7 @@ license="MIT"
 [[mods]]
 modId="moduifixes"
 version="${mod_version}"
-displayName="Mod UI Fixes for SB4"
+displayName="Mod UI Fixes"
 authors="StrawberrySushi_"
 logoFile="logo.png"
 logoBlur=false

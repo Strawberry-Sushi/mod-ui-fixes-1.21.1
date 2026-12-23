@@ -1,4 +1,4 @@
-# Mod UI Fixes for SB4
+# Mod UI Fixes
 
 **Summary (EN):** Makes hardcoded English UI text in RFTools, XNet, Custom Machinery and Refined Types translatable, and fixes a few tooltip and JEI display issues.
 
@@ -8,7 +8,7 @@
 
 ## English
 
-Mod UI Fixes for SB4 is a small client-side mod made for the **FTB StoneBlock 4** modpack, and it works in any NeoForge 1.21.1 pack that uses the same mods.
+Mod UI Fixes is a small client-side mod for NeoForge 1.21.1 modpacks. It takes effect when a pack uses the mods it patches.
 
 Several mods draw parts of their screens from fixed English text instead of translation keys. A resource pack cannot change that text, so those parts stay in English even when the rest of the game is translated. This mod switches those spots to translation keys and fixes some related display problems. It adds no blocks, items or recipes.
 
@@ -55,7 +55,7 @@ MIT
 
 ## 한국어
 
-Mod UI Fixes for SB4는 **FTB StoneBlock 4** 모드팩용으로 만든 작은 클라이언트 전용 모드입니다. 같은 모드를 쓰는 NeoForge 1.21.1 모드팩이라면 어디서든 쓸 수 있습니다.
+Mod UI Fixes는 NeoForge 1.21.1 모드팩용 작은 클라이언트 전용 모드입니다. 패치 대상 모드를 쓰는 팩이라면 어디서든 적용됩니다.
 
 일부 모드는 화면 문구 일부를 번역 키가 아닌 영어 문자열로 직접 그립니다. 리소스팩으로는 이런 문구를 바꿀 수 없어서, 게임의 나머지가 번역돼 있어도 이 부분은 영어로 남습니다. 이 모드는 그런 곳이 번역 키를 읽도록 바꾸고, 관련된 표시 문제도 몇 가지 고칩니다. 블록, 아이템, 레시피는 추가하지 않습니다.
 
