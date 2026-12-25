@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.2] - 2026-12-10
+
+### Changed
+* The jar file is now named `moduifixes-<version>-neoforge-<minecraft version>.jar` (for example `moduifixes-1.3.2-neoforge-1.21.1.jar`), so builds for different Minecraft versions and loaders share one naming scheme.
+* The display name in the mod list is now "Mod UI Fixes" (without the modpack name).
+
 ## [1.3.1] - 2026-12-05
 
 ### Added

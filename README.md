@@ -1,4 +1,4 @@
-# Mod UI Fixes
+# ModUiFixes (Neoforge)
 
 ## Overview
 
@@ -55,7 +55,7 @@ Any key you leave out shows the original English text.
 
 ## Building
 
-Run `./gradlew build` (on Windows, `gradlew.bat build`) with JDK 21. The jar is written to `build/libs/moduifixes-sb4-<version>.jar`. The target mods are fetched from Modrinth's Maven as compile-only dependencies; their versions are set in `gradle.properties`.
+Run `./gradlew build` (on Windows, `gradlew.bat build`) with JDK 21. The jar is written to `build/libs/moduifixes-<version>-neoforge-1.21.1.jar`. The target mods are fetched from Modrinth's Maven as compile-only dependencies; their versions are set in `gradle.properties`.
 
 `./gradlew runClient` starts a development client.
 

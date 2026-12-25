@@ -7,7 +7,7 @@ version = mod_version
 group = mod_group
 
 base {
-    archivesName = 'moduifixes-sb4'
+    archivesName = 'moduifixes'
 }
 
 java {
@@ -65,6 +65,7 @@ processResources {
 }
 
 jar {
+    archiveVersion = "${mod_version}-neoforge-${minecraft_version}"
     from('README.md', 'CHANGELOG.md', 'LICENSE')
     manifest {
         attributes(

@@ -1,4 +1,4 @@
-# Mod UI Fixes
+# ModUiFixes (Neoforge)
 
 **Summary (EN):** Makes hardcoded English UI text in RFTools, XNet, Custom Machinery and Refined Types translatable, and fixes a few tooltip and JEI display issues.
 
