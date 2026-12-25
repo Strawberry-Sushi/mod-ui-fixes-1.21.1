@@ -61,4 +61,6 @@ Run `./gradlew build` (on Windows, `gradlew.bat build`) with JDK 21. The jar is 
 
 ## License
 
-All source code and assets are licensed under MIT.
+Copyright (c) 2026 StrawberrySushi_
+
+[LGPL-3.0-only](https://www.gnu.org/licenses/lgpl-3.0.html). You may include this mod in any modpack. If you distribute a modified version, you must publish its source under the same license. Versions up to 1.3.2 were released under MIT.

@@ -49,7 +49,9 @@ Several mods draw parts of their screens from fixed English text instead of tran
   These are the versions it was tested with; newer versions will probably work too.
 
 ### License
-MIT
+Copyright (c) 2026 StrawberrySushi_
+
+[LGPL-3.0-only](https://www.gnu.org/licenses/lgpl-3.0.html). You may include this mod in any modpack. If you distribute a modified version, you must publish its source under the same license. Versions up to 1.3.2 were released under MIT.
 
 ---
 
@@ -96,4 +98,6 @@ Mod UI Fixes는 NeoForge 1.21.1 모드팩용 작은 클라이언트 전용 모�
   위 버전으로 테스트했으며, 더 새 버전에서도 대부분 동작할 것입니다.
 
 ### 라이선스
-MIT
+Copyright (c) 2026 StrawberrySushi_
+
+[LGPL-3.0-only](https://www.gnu.org/licenses/lgpl-3.0.html). 모드팩에 자유롭게 넣을 수 있습니다. 수정한 버전을 배포할 때는 같은 라이선스로 소스를 공개해야 합니다. 1.3.2까지는 MIT로 배포했습니다.

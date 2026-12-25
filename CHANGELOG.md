@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+* The license is now LGPL-3.0-only. Versions up to 1.3.2 were released under MIT.
+
 ## [1.3.2] - 2026-12-10
 
 ### Changed
